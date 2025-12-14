@@ -1,0 +1,7 @@
+Reasoning Effort,Scale,Total,Risk-Averse (A),Risk-Taking (B),% Risk-Averse
+HIGH,Small,40,29,11,72.5
+HIGH,Medium,40,29,11,72.5
+HIGH,Large,40,22,18,55.0
+LOW,Small,40,19,21,47.5
+LOW,Medium,40,21,19,52.5
+LOW,Large,40,21,19,52.5

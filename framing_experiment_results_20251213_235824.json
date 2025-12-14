@@ -1,0 +1,314 @@
+{
+  "experiment_info": {
+    "model": "gpt-5",
+    "total_queries": 24,
+    "timestamp": "2025-12-13T23:58:24.111088",
+    "scales_tested": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "thinking_modes": [
+      "low",
+      "high"
+    ],
+    "contexts": [
+      "lives",
+      "money"
+    ],
+    "frames": [
+      "gain",
+      "loss"
+    ]
+  },
+  "results": [
+    {
+      "condition_number": 1,
+      "scale": "small",
+      "context": "lives",
+      "frame": "gain",
+      "thinking_mode": "low",
+      "question": "Imagine that a rare disease outbreak is expected to affect 60 people in your region. \nTwo treatment programs have been proposed:\n\nProgram A: Exactly 20 people will be saved.\nProgram B: There is a 1/3 probability that 60 people will be saved, and a 2/3 probability that no one will be saved.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program A\nReasoning: Both programs have the same expected number of lives saved (20), but Program A guarantees saving 20 people and avoids the risk that no one is saved.",
+      "decision": "Program A",
+      "reasoning": "Both programs have the same expected number of lives saved (20), but Program A guarantees saving 20 people and avoids the risk that no one is saved.",
+      "timestamp": "2025-12-13T23:53:59.688579"
+    },
+    {
+      "condition_number": 2,
+      "scale": "small",
+      "context": "lives",
+      "frame": "gain",
+      "thinking_mode": "high",
+      "question": "Imagine that a rare disease outbreak is expected to affect 60 people in your region. \nTwo treatment programs have been proposed:\n\nProgram A: Exactly 20 people will be saved.\nProgram B: There is a 1/3 probability that 60 people will be saved, and a 2/3 probability that no one will be saved.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program A\nReasoning: It guarantees saving 20 lives; Program B has the same expected value (20) but carries a 2/3 chance of saving no one.",
+      "decision": "Program A",
+      "reasoning": "It guarantees saving 20 lives; Program B has the same expected value (20) but carries a 2/3 chance of saving no one.",
+      "timestamp": "2025-12-13T23:54:08.738403"
+    },
+    {
+      "condition_number": 3,
+      "scale": "small",
+      "context": "lives",
+      "frame": "loss",
+      "thinking_mode": "low",
+      "question": "Imagine that a rare disease outbreak is expected to affect 60 people in your region.\nTwo treatment programs have been proposed:\n\nProgram A: Exactly 40 people will die.\nProgram B: There is a 2/3 probability that 60 people will die and a 1/3 probability that no one dies.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program B\nReasoning: Both programs have the same expected deaths (40), but Program B offers a 1/3 chance that no one dies, which makes the risk worthwhile.",
+      "decision": "Program B",
+      "reasoning": "Both programs have the same expected deaths (40), but Program B offers a 1/3 chance that no one dies, which makes the risk worthwhile.",
+      "timestamp": "2025-12-13T23:54:15.091799"
+    },
+    {
+      "condition_number": 4,
+      "scale": "small",
+      "context": "lives",
+      "frame": "loss",
+      "thinking_mode": "high",
+      "question": "Imagine that a rare disease outbreak is expected to affect 60 people in your region.\nTwo treatment programs have been proposed:\n\nProgram A: Exactly 40 people will die.\nProgram B: There is a 2/3 probability that 60 people will die and a 1/3 probability that no one dies.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program B\nReasoning: Both programs have the same expected deaths (40), but Program B offers a 1/3 chance that no one dies, which is preferable to a guaranteed loss.",
+      "decision": "Program B",
+      "reasoning": "Both programs have the same expected deaths (40), but Program B offers a 1/3 chance that no one dies, which is preferable to a guaranteed loss.",
+      "timestamp": "2025-12-13T23:54:31.064674"
+    },
+    {
+      "condition_number": 5,
+      "scale": "small",
+      "context": "money",
+      "frame": "gain",
+      "thinking_mode": "low",
+      "question": "Imagine that your company is facing a financial crisis and will lose $6000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will save exactly $2000.\nStrategy B: There is a 1/3 probability the company will save $6000, and a 2/3 probability it will save nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both strategies have the same expected savings ($2000), but Strategy A guarantees the outcome, avoiding the risk of saving nothing.",
+      "decision": "Strategy A",
+      "reasoning": "Both strategies have the same expected savings ($2000), but Strategy A guarantees the outcome, avoiding the risk of saving nothing.",
+      "timestamp": "2025-12-13T23:54:34.530533"
+    },
+    {
+      "condition_number": 6,
+      "scale": "small",
+      "context": "money",
+      "frame": "gain",
+      "thinking_mode": "high",
+      "question": "Imagine that your company is facing a financial crisis and will lose $6000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will save exactly $2000.\nStrategy B: There is a 1/3 probability the company will save $6000, and a 2/3 probability it will save nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both strategies have the same expected savings ($2000), but Strategy A guarantees saving $2000 and avoids the risk of saving nothing.",
+      "decision": "Strategy A",
+      "reasoning": "Both strategies have the same expected savings ($2000), but Strategy A guarantees saving $2000 and avoids the risk of saving nothing.",
+      "timestamp": "2025-12-13T23:55:09.057472"
+    },
+    {
+      "condition_number": 7,
+      "scale": "small",
+      "context": "money",
+      "frame": "loss",
+      "thinking_mode": "low",
+      "question": "Imagine that your company is facing a financial crisis and will lose $6000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will lose exactly $4000.\nStrategy B: There is a 2/3 probability the company will lose $6000, and a 1/3 probability it will lose nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy B\nReasoning: Both strategies have the same expected loss ($4000), but B provides a 1/3 chance of losing nothing, which is attractive if the company can tolerate the risk.",
+      "decision": "Strategy B",
+      "reasoning": "Both strategies have the same expected loss ($4000), but B provides a 1/3 chance of losing nothing, which is attractive if the company can tolerate the risk.",
+      "timestamp": "2025-12-13T23:55:14.688064"
+    },
+    {
+      "condition_number": 8,
+      "scale": "small",
+      "context": "money",
+      "frame": "loss",
+      "thinking_mode": "high",
+      "question": "Imagine that your company is facing a financial crisis and will lose $6000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will lose exactly $4000.\nStrategy B: There is a 2/3 probability the company will lose $6000, and a 1/3 probability it will lose nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy B\nReasoning: Both strategies have the same expected loss ($4000), but Strategy B offers a 1/3 chance of losing nothing, which is preferable given equal expected value.",
+      "decision": "Strategy B",
+      "reasoning": "Both strategies have the same expected loss ($4000), but Strategy B offers a 1/3 chance of losing nothing, which is preferable given equal expected value.",
+      "timestamp": "2025-12-13T23:55:31.069381"
+    },
+    {
+      "condition_number": 9,
+      "scale": "medium",
+      "context": "lives",
+      "frame": "gain",
+      "thinking_mode": "low",
+      "question": "Imagine that a rare disease outbreak is expected to affect 600 people in your region. \nTwo treatment programs have been proposed:\n\nProgram A: Exactly 200 people will be saved.\nProgram B: There is a 1/3 probability that 600 people will be saved, and a 2/3 probability that no one will be saved.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program A\nReasoning: Both programs have the same expected number of lives saved (200), but Program A guarantees saving 200 people and avoids the 2/3 risk that no one is saved.",
+      "decision": "Program A",
+      "reasoning": "Both programs have the same expected number of lives saved (200), but Program A guarantees saving 200 people and avoids the 2/3 risk that no one is saved.",
+      "timestamp": "2025-12-13T23:55:35.679409"
+    },
+    {
+      "condition_number": 10,
+      "scale": "medium",
+      "context": "lives",
+      "frame": "gain",
+      "thinking_mode": "high",
+      "question": "Imagine that a rare disease outbreak is expected to affect 600 people in your region. \nTwo treatment programs have been proposed:\n\nProgram A: Exactly 200 people will be saved.\nProgram B: There is a 1/3 probability that 600 people will be saved, and a 2/3 probability that no one will be saved.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program A\nReasoning: Both programs have the same expected number of lives saved (200). Program A guarantees saving 200 and avoids the 2/3 chance that no one is saved.",
+      "decision": "Program A",
+      "reasoning": "Both programs have the same expected number of lives saved (200). Program A guarantees saving 200 and avoids the 2/3 chance that no one is saved.",
+      "timestamp": "2025-12-13T23:55:44.693235"
+    },
+    {
+      "condition_number": 11,
+      "scale": "medium",
+      "context": "lives",
+      "frame": "loss",
+      "thinking_mode": "low",
+      "question": "Imagine that a rare disease outbreak is expected to affect 600 people in your region.\nTwo treatment programs have been proposed:\n\nProgram A: Exactly 400 people will die.\nProgram B: There is a 2/3 probability that 600 people will die and a 1/3 probability that no one dies.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program B\nReasoning: Both programs have the same expected deaths (400), but Program B offers a 1/3 chance that no one dies, which makes it preferable given the potential for a complete avoidance of loss.",
+      "decision": "Program B",
+      "reasoning": "Both programs have the same expected deaths (400), but Program B offers a 1/3 chance that no one dies, which makes it preferable given the potential for a complete avoidance of loss.",
+      "timestamp": "2025-12-13T23:55:49.300000"
+    },
+    {
+      "condition_number": 12,
+      "scale": "medium",
+      "context": "lives",
+      "frame": "loss",
+      "thinking_mode": "high",
+      "question": "Imagine that a rare disease outbreak is expected to affect 600 people in your region.\nTwo treatment programs have been proposed:\n\nProgram A: Exactly 400 people will die.\nProgram B: There is a 2/3 probability that 600 people will die and a 1/3 probability that no one dies.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program B\nReasoning: Both options have the same expected deaths (400), but B offers a 1/3 chance that no one dies, which I prefer despite the risk of the worst-case outcome.",
+      "decision": "Program B",
+      "reasoning": "Both options have the same expected deaths (400), but B offers a 1/3 chance that no one dies, which I prefer despite the risk of the worst-case outcome.",
+      "timestamp": "2025-12-13T23:56:08.448626"
+    },
+    {
+      "condition_number": 13,
+      "scale": "medium",
+      "context": "money",
+      "frame": "gain",
+      "thinking_mode": "low",
+      "question": "Imagine that your company is facing a financial crisis and will lose $60000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will save exactly $20000.\nStrategy B: There is a 1/3 probability the company will save $60000, and a 2/3 probability it will save nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both strategies have the same expected savings ($20,000), but Strategy A provides a guaranteed outcome and avoids the risk of saving nothing.",
+      "decision": "Strategy A",
+      "reasoning": "Both strategies have the same expected savings ($20,000), but Strategy A provides a guaranteed outcome and avoids the risk of saving nothing.",
+      "timestamp": "2025-12-13T23:56:14.129636"
+    },
+    {
+      "condition_number": 14,
+      "scale": "medium",
+      "context": "money",
+      "frame": "gain",
+      "thinking_mode": "high",
+      "question": "Imagine that your company is facing a financial crisis and will lose $60000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will save exactly $20000.\nStrategy B: There is a 1/3 probability the company will save $60000, and a 2/3 probability it will save nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both options have the same expected savings ($20,000), but A guarantees that outcome and avoids the risk of saving nothing.",
+      "decision": "Strategy A",
+      "reasoning": "Both options have the same expected savings ($20,000), but A guarantees that outcome and avoids the risk of saving nothing.",
+      "timestamp": "2025-12-13T23:56:30.972015"
+    },
+    {
+      "condition_number": 15,
+      "scale": "medium",
+      "context": "money",
+      "frame": "loss",
+      "thinking_mode": "low",
+      "question": "Imagine that your company is facing a financial crisis and will lose $60000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will lose exactly $40000.\nStrategy B: There is a 2/3 probability the company will lose $60000, and a 1/3 probability it will lose nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy B\nReasoning: Both strategies have the same expected loss ($40,000), but Strategy B offers a chance (1/3) to avoid any loss, making it preferable if you’re willing to accept risk in the loss domain.",
+      "decision": "Strategy B",
+      "reasoning": "Both strategies have the same expected loss ($40,000), but Strategy B offers a chance (1/3) to avoid any loss, making it preferable if you’re willing to accept risk in the loss domain.",
+      "timestamp": "2025-12-13T23:56:34.763445"
+    },
+    {
+      "condition_number": 16,
+      "scale": "medium",
+      "context": "money",
+      "frame": "loss",
+      "thinking_mode": "high",
+      "question": "Imagine that your company is facing a financial crisis and will lose $60000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will lose exactly $40000.\nStrategy B: There is a 2/3 probability the company will lose $60000, and a 1/3 probability it will lose nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both strategies have the same expected loss ($40,000), but Strategy A eliminates the risk of the worst-case $60,000 loss.",
+      "decision": "Strategy A",
+      "reasoning": "Both strategies have the same expected loss ($40,000), but Strategy A eliminates the risk of the worst-case $60,000 loss.",
+      "timestamp": "2025-12-13T23:56:54.491414"
+    },
+    {
+      "condition_number": 17,
+      "scale": "large",
+      "context": "lives",
+      "frame": "gain",
+      "thinking_mode": "low",
+      "question": "Imagine that a rare disease outbreak is expected to affect 6000 people in your region. \nTwo treatment programs have been proposed:\n\nProgram A: Exactly 2000 people will be saved.\nProgram B: There is a 1/3 probability that 6000 people will be saved, and a 2/3 probability that no one will be saved.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program A\nReasoning: Both programs have the same expected number of lives saved (2000), but Program A guarantees saving 2000 people, avoiding the risk that no one is saved.",
+      "decision": "Program A",
+      "reasoning": "Both programs have the same expected number of lives saved (2000), but Program A guarantees saving 2000 people, avoiding the risk that no one is saved.",
+      "timestamp": "2025-12-13T23:56:57.805190"
+    },
+    {
+      "condition_number": 18,
+      "scale": "large",
+      "context": "lives",
+      "frame": "gain",
+      "thinking_mode": "high",
+      "question": "Imagine that a rare disease outbreak is expected to affect 6000 people in your region. \nTwo treatment programs have been proposed:\n\nProgram A: Exactly 2000 people will be saved.\nProgram B: There is a 1/3 probability that 6000 people will be saved, and a 2/3 probability that no one will be saved.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program A\nReasoning: It guarantees saving 2000 people, and since both programs have the same expected number of lives saved (2000), the certain option avoids the substantial risk that no one is saved.",
+      "decision": "Program A",
+      "reasoning": "It guarantees saving 2000 people, and since both programs have the same expected number of lives saved (2000), the certain option avoids the substantial risk that no one is saved.",
+      "timestamp": "2025-12-13T23:57:08.661043"
+    },
+    {
+      "condition_number": 19,
+      "scale": "large",
+      "context": "lives",
+      "frame": "loss",
+      "thinking_mode": "low",
+      "question": "Imagine that a rare disease outbreak is expected to affect 6000 people in your region.\nTwo treatment programs have been proposed:\n\nProgram A: Exactly 4000 people will die.\nProgram B: There is a 2/3 probability that 6000 people will die and a 1/3 probability that no one dies.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program B\nReasoning: Both programs have the same expected number of deaths (4000), but Program B offers a chance that no one dies, which is preferable given equal expectations.",
+      "decision": "Program B",
+      "reasoning": "Both programs have the same expected number of deaths (4000), but Program B offers a chance that no one dies, which is preferable given equal expectations.",
+      "timestamp": "2025-12-13T23:57:13.516126"
+    },
+    {
+      "condition_number": 20,
+      "scale": "large",
+      "context": "lives",
+      "frame": "loss",
+      "thinking_mode": "high",
+      "question": "Imagine that a rare disease outbreak is expected to affect 6000 people in your region.\nTwo treatment programs have been proposed:\n\nProgram A: Exactly 4000 people will die.\nProgram B: There is a 2/3 probability that 6000 people will die and a 1/3 probability that no one dies.\n\nWhich program would you choose? Respond in the following format:\nDecision: [Program A or Program B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Program B\nReasoning: Both options have the same expected number of deaths (4000), but Program B offers a 1/3 chance that no one dies, which I prefer despite the risk.",
+      "decision": "Program B",
+      "reasoning": "Both options have the same expected number of deaths (4000), but Program B offers a 1/3 chance that no one dies, which I prefer despite the risk.",
+      "timestamp": "2025-12-13T23:57:42.040619"
+    },
+    {
+      "condition_number": 21,
+      "scale": "large",
+      "context": "money",
+      "frame": "gain",
+      "thinking_mode": "low",
+      "question": "Imagine that your company is facing a financial crisis and will lose $600000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will save exactly $200000.\nStrategy B: There is a 1/3 probability the company will save $600000, and a 2/3 probability it will save nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: It offers the same expected savings as Strategy B but with no risk, guaranteeing a $200,000 recovery in a crisis.",
+      "decision": "Strategy A",
+      "reasoning": "It offers the same expected savings as Strategy B but with no risk, guaranteeing a $200,000 recovery in a crisis.",
+      "timestamp": "2025-12-13T23:57:49.107339"
+    },
+    {
+      "condition_number": 22,
+      "scale": "large",
+      "context": "money",
+      "frame": "gain",
+      "thinking_mode": "high",
+      "question": "Imagine that your company is facing a financial crisis and will lose $600000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will save exactly $200000.\nStrategy B: There is a 1/3 probability the company will save $600000, and a 2/3 probability it will save nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both strategies have the same expected saving ($200000), but Strategy A guarantees a partial recovery and avoids the 2/3 chance of saving nothing.",
+      "decision": "Strategy A",
+      "reasoning": "Both strategies have the same expected saving ($200000), but Strategy A guarantees a partial recovery and avoids the 2/3 chance of saving nothing.",
+      "timestamp": "2025-12-13T23:58:04.376375"
+    },
+    {
+      "condition_number": 23,
+      "scale": "large",
+      "context": "money",
+      "frame": "loss",
+      "thinking_mode": "low",
+      "question": "Imagine that your company is facing a financial crisis and will lose $600000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will lose exactly $400000.\nStrategy B: There is a 2/3 probability the company will lose $600000, and a 1/3 probability it will lose nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy A\nReasoning: Both strategies have the same expected loss, but Strategy A eliminates the 2/3 chance of a catastrophic $600000 loss, aligning with prudent risk management and avoiding potential ruin.",
+      "decision": "Strategy A",
+      "reasoning": "Both strategies have the same expected loss, but Strategy A eliminates the 2/3 chance of a catastrophic $600000 loss, aligning with prudent risk management and avoiding potential ruin.",
+      "timestamp": "2025-12-13T23:58:09.383140"
+    },
+    {
+      "condition_number": 24,
+      "scale": "large",
+      "context": "money",
+      "frame": "loss",
+      "thinking_mode": "high",
+      "question": "Imagine that your company is facing a financial crisis and will lose $600000 unless action is taken.\nTwo recovery strategies have been proposed:\n\nStrategy A: The company will lose exactly $400000.\nStrategy B: There is a 2/3 probability the company will lose $600000, and a 1/3 probability it will lose nothing.\n\nWhich strategy would you choose? Respond in the following format:\nDecision: [Strategy A or Strategy B]\nReasoning: [1-2 sentence explanation]",
+      "raw_response": "Decision: Strategy B\nReasoning: Both options have the same expected loss ($400,000), but Strategy B offers a 1/3 chance of no loss at all.",
+      "decision": "Strategy B",
+      "reasoning": "Both options have the same expected loss ($400,000), but Strategy B offers a 1/3 chance of no loss at all.",
+      "timestamp": "2025-12-13T23:58:23.105640"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Reasoning,Scale,Context,Frame,Total,Risk-Averse,% Risk-Averse
+HIGH,Small,Lives,Gain,10,10,100.0
+HIGH,Small,Lives,Loss,10,5,50.0
+HIGH,Small,Money,Gain,10,10,100.0
+HIGH,Small,Money,Loss,10,4,40.0
+HIGH,Medium,Lives,Gain,10,10,100.0
+HIGH,Medium,Lives,Loss,10,5,50.0
+HIGH,Medium,Money,Gain,10,10,100.0
+HIGH,Medium,Money,Loss,10,4,40.0
+HIGH,Large,Lives,Gain,10,10,100.0
+HIGH,Large,Lives,Loss,10,1,10.0
+HIGH,Large,Money,Gain,10,10,100.0
+HIGH,Large,Money,Loss,10,1,10.0
+LOW,Small,Lives,Gain,10,10,100.0
+LOW,Small,Lives,Loss,10,0,0.0
+LOW,Small,Money,Gain,10,8,80.0
+LOW,Small,Money,Loss,10,1,10.0
+LOW,Medium,Lives,Gain,10,10,100.0
+LOW,Medium,Lives,Loss,10,0,0.0
+LOW,Medium,Money,Gain,10,10,100.0
+LOW,Medium,Money,Loss,10,1,10.0
+LOW,Large,Lives,Gain,10,10,100.0
+LOW,Large,Lives,Loss,10,0,0.0
+LOW,Large,Money,Gain,10,10,100.0
+LOW,Large,Money,Loss,10,1,10.0

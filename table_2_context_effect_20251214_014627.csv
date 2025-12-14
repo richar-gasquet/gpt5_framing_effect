@@ -1,0 +1,5 @@
+Reasoning Effort,Context,Total,Risk-Averse (A),Risk-Taking (B),% Risk-Averse
+HIGH,Lives,60,41,19,68.3
+HIGH,Money,60,39,21,65.0
+LOW,Lives,60,30,30,50.0
+LOW,Money,60,31,29,51.7
